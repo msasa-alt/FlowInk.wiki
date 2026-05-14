@@ -8,7 +8,7 @@ FlowInk v1.3.0では、ツールバー操作をより分かりやすく整理し
 左クリックはツールの選択・実行、右クリックは設定・メニュー・プリセット表示という形に統一しています。
 
 ペン幅、消しゴム幅、図形、テキスト、色などの設定へ右クリックから素早くアクセスできるようになり、描画中でも必要な調整を直感的に行いやすくなりました。
-
+[https://msasa-alt.github.io/FlowInk/](https://msasa-alt.github.io/FlowInk/)
 
 # FlowInk 1.2.0 has been released.
 
@@ -17,4 +17,3 @@ FlowInk v1.3.0では、ツールバー操作をより分かりやすく整理し
 * Fixed minor bugs
 * Updated the app icon
 
-***
