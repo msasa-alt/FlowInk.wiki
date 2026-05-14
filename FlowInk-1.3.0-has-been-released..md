@@ -1,1 +1,0 @@
-Toolbar operations have been reorganized so that left-click selects or runs the main action, while right-click opens related settings, menus, or presets. This makes it easier to quickly adjust pen width, eraser width, shapes, text, and color settings while using FlowInk.
