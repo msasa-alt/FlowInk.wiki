@@ -1,3 +1,10 @@
+# FlowInk 1.4.0 has been released.
+FlowInk v1.4.0 improves the pen preset feature.
+
+In addition to pen width, each preset can now store its own color and transparency settings. The previous width-only preset style is still available.
+
+The eraser width presets have also been updated to match the pen preset display, making each width easier to understand by showing it as a circle size.
+
 # FlowInk 1.3.0 has been released.
 Toolbar operations have been reorganized so that left-click selects or runs the main action, while right-click opens related settings, menus, or presets. This makes it easier to quickly adjust pen width, eraser width, shapes, text, and color settings while using FlowInk. [https://msasa-alt.github.io/FlowInk/](https://msasa-alt.github.io/FlowInk/)
 
