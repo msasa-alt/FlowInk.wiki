@@ -1,5 +1,5 @@
 # FlowInk 1.5.0 has been released.
- [https://msasa-alt.github.io/FlowInk/](https://msasa-alt.github.io/FlowInk/)
+ Check out the site. [https://msasa-alt.github.io/FlowInk/](https://msasa-alt.github.io/FlowInk/)
 
 # FlowInk 1.4.0 has been released.
 FlowInk v1.4.0 improves the pen preset feature.
